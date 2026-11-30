@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Puja Ghosh 👋</h1>
+<h1 align="center">Hi, I'm Puja Ghosh 
 <h3 align="center">Robotics & Embedded Systems · BS @ IISc Bengaluru</h3>
 
 <p align="center">
